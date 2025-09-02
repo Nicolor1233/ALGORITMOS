@@ -1,0 +1,10 @@
+NICOLLE ORJUELA MARTINEZ
+LIC. FISICA
+BUSCADORES EN LINEA
+
+Son aplicaciones informaticas que clasifican, organizacion informacion para poder mostrarla en un navegador, esta se recolecta atra vez de algoritmos, un 
+ejemplo de esto es google, uno de los utilizados en el mundo,los funcionarios de este crearon un algoritmo llamado PageRank que consiste en clasificar la informacion en internet
+para ofrecer los resultados mas utiles y relevantes para los usuarios, por otro lado estos buscadores contienen comandos de busqueda como: (-) el guion se utiliza para excluir algun tema en especifico, ("") las comillas se utilizan para realizar unicamente una busqueda de las palabras  
+relacionadas con la oracion, (+) sirve para que en la busqueda se incluya la palabra y encuentre paginas que la incluya, otros comandos importantes son intitle, intext y filetype,
+unos ejemplos som la calculadora, convertidor de unidade y graficas en 2D.
+Tambien encontramos navegadores enfocados al ambito academico como Google academic.   
